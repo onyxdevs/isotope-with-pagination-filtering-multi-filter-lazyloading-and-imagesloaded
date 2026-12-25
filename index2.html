@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+	<!-- Viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+
+	<title>Isotope with two filters and a sorry message if no results were found</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="http://onyxdev.net/files/assets/images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="http://onyxdev.net/files/assets/images/favicons/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="http://onyxdev.net/files/assets/images/favicons/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="http://onyxdev.net/files/assets/images/favicons/manifest.json">
+    <link rel="mask-icon" href="http://onyxdev.net/files/assets/images/favicons/safari-pinned-tab.svg" color="#34b2a7">
+    <link rel="shortcut icon" href="http://onyxdev.net/files/assets/images/favicons/favicon.ico">
+    <meta name="msapplication-config" content="http://onyxdev.net/files/assets/images/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#34b2a7">
+
+	<!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+
+	<!-- Libraries/Plugins -->
+	<link id="bootstrap-css" href="assets/css/bootstrap.min.css" rel="stylesheet">
+	<link id="venobox" href="assets/css/venobox.css" rel="stylesheet">
+
+	<!-- Icons Library -->
+	<link id="ionicons-css" href="assets/css/ionicons.min.css" rel="stylesheet">
+
+	<!-- Main CSS -->
+	<link id="onyx-css" href="style.css" rel="stylesheet">
+	<link id="onyx-responsive-css" href="assets/css/responsive.css" rel="stylesheet">
+
+</head>
+<body>
+
+	<div class="container">
+
+	    <!-- Title -->
+	    <div class="row">
+	        <div class="col-12">
+	            <h1 class="page-title">Isotope with pagination, filtering, multi-filter, lazyloading and imagesloaded</h1>
+	        </div>
+	    </div>
+	    <div class="row">
+	        <div class="col-12 text-center btns">
+	            <a href="index.html">One Filter With Pagination</a>
+	            <a href="index2.html">Two Filters Without Pagination</a>
+	        </div>
+	    </div>
+
+		<!-- Page body -->
+		<div class="row page-section-margin-top">
+
+			<div class="col-12 page-section-margin-bottom">
+				<div class="body-content">
+
+					<div class="row">
+						<div class="col-md-12 filters-container gallery-items-filters text-center">
+							<select name="" class="year-select">
+								<option value="*" selected="selected">Choose Year</option>
+								<option value=".2017">2017</option>
+								<option value=".2016">2016</option>
+							</select>
+							<select name="" class="year-select">
+								<option value="*" selected="selected">Choose Area</option>
+								<option value=".yurtici">Area 1</option>
+								<option value=".yurtdisi">Area 2</option>
+							</select>
+						</div>
+					</div>
+
+					<hr>
+
+					<div class="no-results">We are sorry, No term matches your search.</div>
+					
+					<div class="row gallery-items">
+
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtici">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-62626.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-62626.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">09.05.2017 / 12.05.2017</span>
+									<h6 class="title">2017 Lorem ipsum dolor</h6>
+									<p class="desc">Phasellus sed viverra augue. Mauris ultrices auctor augue, ac fringilla ante porta quis. In hac habitasse platea dictumst. Duis imperdiet nisl pretium cursus efficitur. Nunc nec tellus sapien. </p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-62628.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-62628.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">09.03.2017 / 11.03.2017</span>
+									<h6 class="title">2017 consectetur adipiscing</h6>
+									<p class="desc">Sed a cursus ex. Cras eu tristique ligula. Suspendisse neque leo, venenatis pharetra risus vitae, viverra lobortis turpis. Vivamus ultrices venenatis nulla. Quisque tempus diam non eros rhoncus, ac posuere orci tempor.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-204800.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-204800.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">01.03.2017 / 03.03.2017</span>
+									<h6 class="title">2017 dictum elit</h6>
+									<p class="desc">Mauris sit amet tincidunt diam. Pellentesque ac ex vel nisi auctor egestas. Aenean luctus consequat felis ut vulputate. Ut a varius arcu, nec hendrerit felis. Maecenas cursus dui vitae placerat posuere. Aliquam rhoncus massa urna, eu mollis tortor lobortis ornare.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-62624.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-62624.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">22.02.2017 / 25.02.2017</span>
+									<h6 class="title">2017 Vestibulum vestibulum</h6>
+									<p class="desc">Curabitur scelerisque imperdiet eros, ut tempus ligula iaculis sed. Duis efficitur tortor turpis, at elementum libero iaculis non. Duis aliquet est vel egestas venenatis. Duis lobortis accumsan diam, in blandit felis aliquam id.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-204821.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-204821.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">21.02.2017 / 23.02.2017</span>
+									<h6 class="title">2017 Sed mollis non</h6>
+									<p class="desc">Nunc mauris mauris, condimentum id neque ut, laoreet egestas risus. Quisque iaculis, metus non scelerisque blandit, lacus lectus faucibus purus, dignissim posuere ex mi non enim.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-228216.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-228216.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">16.02.2017 / 18.02.2017</span>
+									<h6 class="title">2017 Nunc mauris mauris</h6>
+									<p class="desc">Aenean nec semper arcu, eget tempus dui. Mauris dictum pharetra finibus. Donec aliquam enim ac dapibus varius.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2017 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-228217.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-228217.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">10.01.2017 / 12.01.2017</span>
+									<h6 class="title">2017 Aliquam rhoncus massa</h6>
+									<p class="desc">Sed mollis non arcu sit amet efficitur. Sed tincidunt luctus turpis, nec fringilla felis gravida eget. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+						<!-- Blog item -->
+						<div class="col-lg-4 col-md-6 col-sm-6 col-12 2016 yurtdisi">
+							<article class="blog-item">
+								<a href="images/gallery/emre-gencer-228221.jpg" class="venobox" data-gall="blog">
+									<img src="images/gallery/thumbs/emre-gencer-228221.jpg" alt="">
+								</a>
+								<div class="content">
+									<span class="date">18.06.2016 / 20.06.2016</span>
+									<h6 class="title">2016 Aenean luctus consequat</h6>
+									<p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In a turpis tempus, euismod sapien ac, dictum elit. Donec quis ante sapien. Vestibulum vestibulum molestie elit sed fermentum.</p>
+								</div>
+							</article>
+						</div>
+						<!-- /Blog item -->
+
+					</div>
+
+				</div>
+			</div>
+		</div>
+		<!-- /Page body -->
+
+	</div>
+	<!-- /Page container -->
+
+	<!-- JQuery -->
+	<script src="assets/js/jquery-1.10.2.min.js"></script>
+
+	<!-- Isotope -->
+	<script src="assets/js/imagesloaded.pkgd.min.js"></script>
+
+	<!-- Isotope -->
+	<script src="assets/js/isotope.pkgd.min.js"></script>
+
+	<!-- Venobox -->
+	<script src="assets/js/venobox.min.js"></script>
+
+	<!-- Main JS file -->
+	<script src="assets/js/scripts.js"></script>
+
+	</body>
+</html>
