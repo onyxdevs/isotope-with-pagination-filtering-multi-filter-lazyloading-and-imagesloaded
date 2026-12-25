@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="en-US">
+<head>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+	<!-- Viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+
+	<title>Isotope with pagination, filtering, multi-filter, lazyloading and imagesloaded</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="http://onyxdev.net/files/assets/images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="http://onyxdev.net/files/assets/images/favicons/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="http://onyxdev.net/files/assets/images/favicons/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="http://onyxdev.net/files/assets/images/favicons/manifest.json">
+    <link rel="mask-icon" href="http://onyxdev.net/files/assets/images/favicons/safari-pinned-tab.svg" color="#34b2a7">
+    <link rel="shortcut icon" href="http://onyxdev.net/files/assets/images/favicons/favicon.ico">
+    <meta name="msapplication-config" content="http://onyxdev.net/files/assets/images/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#34b2a7">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700" rel="stylesheet">
+
+	<!-- Libraries/Plugins -->
+	<link id="bootstrap-css" href="assets/css/bootstrap.min.css" rel="stylesheet">
+	<link id="venobox" href="assets/css/venobox.css" rel="stylesheet">
+
+	<!-- Icons Library -->
+	<link id="ionicons-css" href="assets/css/ionicons.min.css" rel="stylesheet">
+
+	<!-- Main CSS -->
+	<link id="onyx-css" href="style.css" rel="stylesheet">
+	<link id="onyx-responsive-css" href="assets/css/responsive.css" rel="stylesheet">
+
+</head>
+<body>
+
+	<div class="container">
+
+	    <!-- Title -->
+	    <div class="row">
+	        <div class="col-12">
+	            <h1 class="page-title">Isotope with pagination, filtering, multi-filter, lazyloading and imagesloaded</h1>
+	        </div>
+	    </div>
+	    <div class="row">
+	        <div class="col-12 text-center btns">
+	            <a href="index.html">One Filter With Pagination</a>
+	            <a href="index2.html">Two Filters Without Pagination</a>
+	        </div>
+	    </div>
+
+		<!-- Page body -->
+		<div class="row">
+
+			<div class="col-12">
+				<div class="body-content">
+
+					<div class="gallery-container">
+
+						<!-- Gallery filters -->
+						<div class="filters-container text-center">
+							<select name="" class="year-select">
+								<option data-filter="*" selected="selected">Choose a Year</option>
+								<option data-filter="2017">2017</option>
+								<option data-filter="2016">2016</option>
+								<option data-filter="2015">2015</option>
+								<option data-filter="2016">2014</option>
+								<option data-filter="2015">2013</option>
+								<option data-filter="2015">2012</option>
+								<option data-filter="2015">2011</option>
+								<option data-filter="2015">2010</option>
+							</select>
+						</div>
+						<!-- /Gallery filters -->
+
+						<hr>
+
+						<div class="row gallery-items onyx-pagination" items-count="6" items-count-resp="4">
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2017">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-62624.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-62624.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2016">
+								<div class="gallery-item press video">
+									<a href="https://youtu.be/NyDS0NfVZDk" class="venobox" data-gall="Press" data-vbtype="video" data-autoplay="true">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-436857.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2015">
+								<div class="gallery-item press video">
+									<a href="https://vimeo.com/220150454" class="venobox" data-gall="Press" data-vbtype="video" data-autoplay="true">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-436854.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2014">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-62626.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-62626.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2013">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-62628.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-62628.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2012">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-204800.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-204800.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2011">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-204821.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-204821.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2010">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-228216.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-228216.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2017">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-228217.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-228217.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2016">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-228221.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-228221.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2015">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-228223.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-228223.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2014">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-228224.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-228224.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2013">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-231167.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-231167.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2012">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-338928.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-338928.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2011">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-364602.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-364602.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2010">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-364606.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-364606.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2017">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-375240.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-375240.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2016">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-375241.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-375241.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2015">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-431917.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-431917.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2014">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-436854.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-436854.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+							<!-- Gallery item -->
+							<div class="col-lg-4 col-md-4 col-sm-6 col-12 gallery-item-outer" data-filter="2013">
+								<div class="gallery-item press">
+									<a href="images/gallery/emre-gencer-436857.jpg" class="venobox" data-gall="Press">
+										<img src="assets/images/blank.gif" data-original="images/gallery/thumbs/emre-gencer-436857.jpg" alt="">
+									</a>
+								</div>
+							</div>
+							<!-- /Gallery item -->
+
+						</div>
+
+					</div>
+
+	                <div class="pagination">
+	                    <a href="#" class="active"><i class="ion-ios-arrow-back"></i></a>
+	                    <a href="#" class="active">1</a>
+	                    <a href="#">2</a>
+	                    <a href="#">3</a>
+	                    <a href="#"><i class="ion-ios-arrow-forward"></i></a>
+	                </div>
+
+				</div>
+			</div>
+		</div>
+		<!-- /Page body -->
+
+	</div>
+	<!-- /Page container -->
+
+	<!-- JQuery -->
+	<script src="assets/js/jquery-1.10.2.min.js"></script>
+
+	<!-- Isotope -->
+	<script src="assets/js/imagesloaded.pkgd.min.js"></script>
+
+	<!-- Isotope -->
+	<script src="assets/js/isotope.pkgd.min.js"></script>
+
+	<!-- Venobox -->
+	<script src="assets/js/venobox.min.js"></script>
+
+	<!-- Main JS file -->
+	<script src="assets/js/scripts.js"></script>
+
+</body>
+</html>
